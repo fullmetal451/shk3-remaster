@@ -1,0 +1,95 @@
+{
+ "note": "所有位址以此清冊的 SHK3_.EXE 為準；存檔 .SAV 與 SAVEHEAD.DAT 會變動，不列入",
+ "files": [
+  {
+   "file": "DELSAV.BAT",
+   "size": 50,
+   "md5": "4c4ecff994a7f12a4ff720c3b493b054",
+   "sha256": "196918105504ff57432208106b7ab28fb8900fb50df05985666e41654d0f4855"
+  },
+  {
+   "file": "LOADING0.PCX",
+   "size": 29884,
+   "md5": "00e77ef06eb59c778df909c7542cb0eb",
+   "sha256": "230156daf718da6e5f403a836ee62df43e67d192e48709eabb0d6297dce12836"
+  },
+  {
+   "file": "LOADING1.PCX",
+   "size": 29001,
+   "md5": "7d339f67b272bf2b55e802787cc859cc",
+   "sha256": "720c90bdbcbb6d9217a377b9f952ef4ed6756bf2db7d11d91d57c050a46306ce"
+  },
+  {
+   "file": "LOADING2.PCX",
+   "size": 31232,
+   "md5": "f77cfe31836687d7d13d2899a31ce766",
+   "sha256": "789fbda0e17d38060ee077d6b06bdcd1b9c604557ed946cd7a89147060eb97d2"
+  },
+  {
+   "file": "LOADING3.PCX",
+   "size": 31208,
+   "md5": "a1f1e14ae68b998a3ff400d139e79ec0",
+   "sha256": "1f327971012fd9429b5f04e85aeec2b1778a7883fb40dee3729551b797f6ef5f"
+  },
+  {
+   "file": "PUBDATA.YIN",
+   "size": 52033708,
+   "md5": "e50641b5f7418e0e57d0cdaa3641db30",
+   "sha256": "c893aa78004b25ffd04bd8086f2d9b9b23b81ab43377e82f4ac44e77c45706ee"
+  },
+  {
+   "file": "SETUP.CFG",
+   "size": 24,
+   "md5": "00c03452bc3281641a197a04cdb2777c",
+   "sha256": "21b6ed77697c26e1734511909b89491d45e3785b831e0e8d559680786bddb4ff"
+  },
+  {
+   "file": "SETUP.EXE",
+   "size": 40460,
+   "md5": "90a1b9b7421a64a0aa6f2f9a76a5358a",
+   "sha256": "94a7d122605d5cf8ad4fc275729a6637dcbef96fd8502be63911c7db87de1337"
+  },
+  {
+   "file": "SHK3.ICO",
+   "size": 766,
+   "md5": "9e9b26649adf2b48e15c8d0d017434d9",
+   "sha256": "d2774a15cf0827a0a2ff53423f5b8bb4e17ff4aa86dd7b2c13cdde370313cbc4"
+  },
+  {
+   "file": "SHK3.cue",
+   "size": 1069,
+   "md5": "de7ec2c1eedba8deb36d025cb15f1135",
+   "sha256": "b2b45c6dfb6602dd7336ed7692672cc8f209118d29c8a28552f3372eaacf694b"
+  },
+  {
+   "file": "SHK3_.EXE",
+   "size": 411671,
+   "md5": "9afcdbe870b5daa9a7187312c691465f",
+   "sha256": "76252b577a6d531c83b3a92d0493095a0e3dc43626f83a785b79d23fbb6f8230"
+  },
+  {
+   "file": "ssFIGHT.YIN",
+   "size": 161289444,
+   "md5": "97698046469b02092c380707b50cb9aa",
+   "sha256": "759811f1b5663f96bbece0228438c61b9b9fe7f30779c8d60d3f094599fdfda6"
+  },
+  {
+   "file": "攻略1.txt",
+   "size": 46383,
+   "md5": "1e5f9fbeaa2e2112720086122cbad12b",
+   "sha256": "65da1f698ffe3986960bf96e60703079423ebbc9f56bc9df7af6a6cf67a7a762"
+  },
+  {
+   "file": "攻略2.txt",
+   "size": 5032,
+   "md5": "212cc560db0d83dfe1f481d58d8c6a7d",
+   "sha256": "601bc5fdb4eba7ef1139782c2fbe399c422d6d40da8621ad5d4c1d6b19b36af5"
+  },
+  {
+   "file": "攻略秘籍.txt",
+   "size": 2265,
+   "md5": "ffbf1b781db014224e56260f17067ed0",
+   "sha256": "a71c454e4ce24997d29da7e62481b8a270d7e210b9112235fc3d3ae22811f99e"
+  }
+ ]
+}
